@@ -1,0 +1,2 @@
+Eigen (private) bibliotheken komen hier. Voor dit project niet nodig:
+alle bibliotheken worden via lib_deps in platformio.ini binnengehaald.
